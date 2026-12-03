@@ -6,7 +6,7 @@
 
 3.Stabilizator:
 
-_xTPS61023 (5v) -> volt boost (do tego cewka)
+_xTPS61023 (5v) -> volt boost -> using voltage divider could multiply outcome power (0.6V) -> voltage restitors makes it 8 times slover  and tps61023 thinks he must pomp another voltaeg than we got 0.6V * 8 = 4.8V
 AMS1117-3.3 -> stabilize
 
 3.1 Transistors:
@@ -29,13 +29,33 @@ AMS1117-3.3 -> stabilize
 1xICM-42688-P
 
 9.Resistors:
-4x100om
-4x10kom
+
+
 
 
 10.Condenstators:
 cerammic vs electrolytic:
 ceramic dont have polarisatiion (+-) and is faster than electrolytic and have very high reliability but have less power values
+
+STM32F405RGT6 
+
+TPS61023DRLT 
+
+NRF24L01 
+
+W25Q128JVSIQ 
+
+ICM-42688-P 
+
+BMP388 
+
+SN65HVD230DR 
+
+Motors 
+
+AMS1117-3.3
+
+CRYSTAL_GND24
 
 
 

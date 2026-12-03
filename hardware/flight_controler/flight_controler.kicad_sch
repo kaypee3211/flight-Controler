@@ -3526,6 +3526,265 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TPS1023DRLT:TPS61023DRLT"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 11.1506 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TPS61023DRLT"
+				(at -12.7 -14.1478 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "SOT50P160X60-6N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/tps61023"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps61023"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "DESCRIPTION" "3.7-A boost converter with 0.5-V ultra-low input voltage"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MPN" "TPS61023DRLT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS61023DRLT/Texas+Instruments/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS61023DRLT_0_0"
+				(rectangle
+					(start -12.7 -10.16)
+					(end 12.7 10.16)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "FB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "SW"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:AO3400A"
 			(pin_names
 				(offset 0)
@@ -4161,145 +4420,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V8"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V8"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V8\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V8_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V8_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -4415,6 +4535,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VPP"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VPP"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VPP\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VPP_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VPP_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 14.605 13.335)
@@ -4429,6 +4688,18 @@
 		(uuid "0342710a-1072-4bb1-b58e-30d27d18c1c1")
 	)
 	(rectangle
+		(start 160.655 16.51)
+		(end 228.6 65.405)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "06dff332-aed9-4fff-a6ba-69bda682c486")
+	)
+	(rectangle
 		(start 217.805 116.205)
 		(end 284.48 163.83)
 		(stroke
@@ -4439,6 +4710,18 @@
 			(type none)
 		)
 		(uuid "083fdfeb-4c57-4b53-9f1e-e7e3407698c2")
+	)
+	(rectangle
+		(start 116.84 37.465)
+		(end 159.385 74.295)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09b24b95-b1b9-42e9-a379-86a49784f019")
 	)
 	(rectangle
 		(start 165.735 68.58)
@@ -4465,8 +4748,20 @@
 		(uuid "3082ecff-3400-42ce-9c94-26be7cc4c9ca")
 	)
 	(rectangle
-		(start 67.31 15.875)
-		(end 111.125 48.26)
+		(start 132.715 13.335)
+		(end 158.115 35.56)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "70aa12ab-7380-44b3-8ee4-e81586514abe")
+	)
+	(rectangle
+		(start 184.15 32.385)
+		(end 227.965 64.77)
 		(stroke
 			(width 0)
 			(type default)
@@ -4477,8 +4772,8 @@
 		(uuid "7d3c2d19-78ae-4281-b817-af244e4c3e81")
 	)
 	(rectangle
-		(start 241.3 29.21)
-		(end 281.94 67.945)
+		(start 173.99 124.46)
+		(end 214.63 163.195)
 		(stroke
 			(width 0)
 			(type default)
@@ -4501,8 +4796,8 @@
 		(uuid "bcb74493-578c-4ebb-8309-12f4ac878e5a")
 	)
 	(rectangle
-		(start 187.325 20.955)
-		(end 238.76 67.31)
+		(start 231.775 20.955)
+		(end 283.21 67.31)
 		(stroke
 			(width 0)
 			(type default)
@@ -4526,7 +4821,7 @@
 	)
 	(text "TRANSISTORS"
 		(exclude_from_sim no)
-		(at 74.422 18.288 0)
+		(at 191.262 34.798 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4546,7 +4841,7 @@
 	)
 	(text "CAN\n"
 		(exclude_from_sim no)
-		(at 194.31 23.876 0)
+		(at 238.76 23.876 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4564,6 +4859,16 @@
 		)
 		(uuid "aa002504-c005-4bf5-82f5-20164862b0c3")
 	)
+	(text "STABILIZATOR"
+		(exclude_from_sim no)
+		(at 139.7 15.748 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bb8a0334-662e-4f45-bb5b-4a03c8d3aabb")
+	)
 	(text "GYROSCOPE\n"
 		(exclude_from_sim no)
 		(at 224.79 119.38 0)
@@ -4573,6 +4878,16 @@
 			)
 		)
 		(uuid "be5298f2-643d-4940-bb15-01cbb442d7ea")
+	)
+	(text "VOLT BOOST"
+		(exclude_from_sim no)
+		(at 124.206 39.878 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d953fc54-c905-439e-baf2-e9a4ff71034c")
 	)
 	(text "MAIN CPU\n"
 		(exclude_from_sim no)
@@ -4586,13 +4901,23 @@
 	)
 	(text "BAROMETER\n"
 		(exclude_from_sim no)
-		(at 247.65 32.004 0)
+		(at 180.34 127.254 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "dfb372f9-2990-4683-a0ab-e9f5def164ab")
+	)
+	(text "MOTORS"
+		(exclude_from_sim no)
+		(at 165.1 18.288 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e6f18601-4709-4ecf-846d-6e01b6572d89")
 	)
 	(text "POWER SECTION\n"
 		(exclude_from_sim no)
@@ -4603,6 +4928,84 @@
 			)
 		)
 		(uuid "f46e3e18-857c-407d-9cec-b619cc58ea65")
+	)
+	(symbol
+		(lib_id "power:VPP")
+		(at 92.71 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01cafcf8-dd3d-4a47-9283-77e9a3868b04")
+		(property "Reference" "#PWR03"
+			(at 92.71 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VPP"
+			(at 92.71 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VPP\""
+			(at 92.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13e99a4f-c80c-424f-bba8-d220864e9c60")
+		)
+		(instances
+			(project "flight_controler"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "STM32F405RGT6:STM32F405RGT6")
@@ -4947,7 +5350,7 @@
 	)
 	(symbol
 		(lib_id "SN65HVD230DR:SN65HVD230DR")
-		(at 212.09 45.72 0)
+		(at 256.54 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4958,7 +5361,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e97a5ae-9688-4704-bd87-414e3c230d7a")
 		(property "Reference" "U2"
-			(at 212.09 27.94 0)
+			(at 256.54 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4968,7 +5371,7 @@
 			)
 		)
 		(property "Value" "SN65HVD230DR"
-			(at 212.09 30.48 0)
+			(at 256.54 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4978,7 +5381,7 @@
 			)
 		)
 		(property "Footprint" "SOIC127P599X175-8N"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +5393,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn65hvd230"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +5405,7 @@
 			)
 		)
 		(property "Description" "3.3 V CAN Transceiver with Standby Mode"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5014,7 +5417,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/sn65hvd230"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5026,7 +5429,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,7 +5441,7 @@
 			)
 		)
 		(property "MPN" "SN65HVD230DR"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,7 +5453,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/SN65HVD230DR/Texas+Instruments/view-part/"
-			(at 212.09 45.72 0)
+			(at 256.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5096,7 +5499,7 @@
 	)
 	(symbol
 		(lib_id "BMP388:BMP388")
-		(at 261.62 49.53 0)
+		(at 194.31 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5107,7 +5510,7 @@
 		(fields_autoplaced yes)
 		(uuid "12c3035e-dc31-4527-b812-1fa45cfdf3c3")
 		(property "Reference" "U3"
-			(at 261.62 31.75 0)
+			(at 194.31 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5117,7 +5520,7 @@
 			)
 		)
 		(property "Value" "BMP388"
-			(at 261.62 34.29 0)
+			(at 194.31 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5127,7 +5530,7 @@
 			)
 		)
 		(property "Footprint" "XDCR_BMP388"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5139,7 +5542,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BMP388_Bosch_Sensortec.pdf"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5151,7 +5554,7 @@
 			)
 		)
 		(property "Description" "Pressure Sensor 4.35PSI ~{} 18.13PSI (30kPa ~{} 125kPa) Absolute - - 10-WFLGA"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5163,7 +5566,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BMP388_Bosch_Sensortec.pdf"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5175,7 +5578,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Bosch Sensortec"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5187,7 +5590,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.8 mm"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5199,7 +5602,7 @@
 			)
 		)
 		(property "MPN" "BMP388"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,7 +5614,7 @@
 			)
 		)
 		(property "PARTREV" "1.7"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5626,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/BMP388/Bosch/view-part/"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5235,7 +5638,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 261.62 49.53 0)
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5286,8 +5689,162 @@
 		)
 	)
 	(symbol
+		(lib_id "TPS1023DRLT:TPS61023DRLT")
+		(at 138.43 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d4d4cdd-b0d8-4998-84a0-fbc49dc24132")
+		(property "Reference" "U8"
+			(at 138.43 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS61023DRLT"
+			(at 138.43 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SOT50P160X60-6N"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/tps61023"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps61023"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "DESCRIPTION" "3.7-A boost converter with 0.5-V ultra-low input voltage"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TPS61023DRLT"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS61023DRLT/Texas+Instruments/view-part/"
+			(at 138.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "2"
+			(uuid "bfa21ddd-c0cf-4077-abd9-67ed4e3edb92")
+		)
+		(pin "5"
+			(uuid "4e265e4c-b30a-409a-9d45-3ae2a4733cea")
+		)
+		(pin "3"
+			(uuid "bffc0dd5-306a-45bd-8d37-18204eca6b22")
+		)
+		(pin "1"
+			(uuid "46928a40-33b1-4bfc-8c5d-73dfae00bedd")
+		)
+		(pin "6"
+			(uuid "31a0769d-aed4-420c-9f50-a5a9e712780f")
+		)
+		(pin "4"
+			(uuid "da64a790-fd5e-495e-be53-da7cf0b361db")
+		)
+		(instances
+			(project "flight_controler"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 62.23 45.72 0)
+		(at 177.8 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5298,7 +5855,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e5a1e3b-b9fc-4d57-be6d-9fd5120f05da")
 		(property "Reference" "D1"
-			(at 61.9125 39.37 0)
+			(at 177.4825 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5308,7 +5865,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 61.9125 41.91 0)
+			(at 177.4825 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5318,7 +5875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 45.72 0)
+			(at 177.8 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5329,7 +5886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 45.72 0)
+			(at 177.8 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5340,7 +5897,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 62.23 45.72 0)
+			(at 177.8 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5505,7 +6062,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 62.23 35.56 0)
+		(at 177.8 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5516,7 +6073,7 @@
 		(fields_autoplaced yes)
 		(uuid "45078d69-5d87-4d3e-bb87-287aa623a5ac")
 		(property "Reference" "D3"
-			(at 61.9125 29.21 0)
+			(at 177.4825 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5526,7 +6083,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 61.9125 31.75 0)
+			(at 177.4825 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5536,7 +6093,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 35.56 0)
+			(at 177.8 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +6104,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 35.56 0)
+			(at 177.8 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5558,7 +6115,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 62.23 35.56 0)
+			(at 177.8 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5788,7 +6345,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117")
-		(at 25.4 38.1 0)
+		(at 146.05 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5799,7 +6356,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f98cef2-fe22-4656-a1d9-d355a4b20892")
 		(property "Reference" "U6"
-			(at 25.4 31.75 0)
+			(at 146.05 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5809,7 +6366,7 @@
 			)
 		)
 		(property "Value" "AMS1117"
-			(at 25.4 34.29 0)
+			(at 146.05 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5819,7 +6376,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 25.4 33.02 0)
+			(at 146.05 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5830,7 +6387,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 27.94 44.45 0)
+			(at 148.59 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5841,7 +6398,7 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, adjustable output, SOT-223"
-			(at 25.4 38.1 0)
+			(at 146.05 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5871,7 +6428,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 74.93 31.75 0)
+		(at 201.93 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5882,7 +6439,7 @@
 		(fields_autoplaced yes)
 		(uuid "5abf5dea-16d8-46be-aa2b-47c53428e024")
 		(property "Reference" "Q1"
-			(at 81.28 30.4799 0)
+			(at 208.28 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5893,7 +6450,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 81.28 33.0199 0)
+			(at 208.28 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5904,7 +6461,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 80.01 33.655 0)
+			(at 207.01 47.625 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5917,7 +6474,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 80.01 35.56 0)
+			(at 207.01 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5929,7 +6486,7 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 74.93 31.75 0)
+			(at 201.93 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5959,7 +6516,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 20.32 180)
+		(at 97.79 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5970,7 +6527,7 @@
 		(fields_autoplaced yes)
 		(uuid "6430cbf5-43c6-4111-bb06-ce9b89875490")
 		(property "Reference" "#PWR01"
-			(at 63.5 13.97 0)
+			(at 97.79 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5981,7 +6538,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 15.24 0)
+			(at 97.79 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5991,7 +6548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 20.32 0)
+			(at 97.79 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +6559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 20.32 0)
+			(at 97.79 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,7 +6570,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 20.32 0)
+			(at 97.79 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6037,7 +6594,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 74.93 43.18 0)
+		(at 193.04 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6048,7 +6605,7 @@
 		(fields_autoplaced yes)
 		(uuid "79d7ec2e-81f7-4b45-89d9-6d7284ac8bad")
 		(property "Reference" "Q4"
-			(at 81.28 41.9099 0)
+			(at 199.39 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6059,7 +6616,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 81.28 44.4499 0)
+			(at 199.39 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6070,7 +6627,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 80.01 45.085 0)
+			(at 198.12 60.325 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6083,7 +6640,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 80.01 46.99 0)
+			(at 198.12 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6652,7 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 74.93 43.18 0)
+			(at 193.04 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +6682,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 50.8 35.56 0)
+		(at 166.37 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6133,10 +6690,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "910e15a6-53d0-4439-b2bd-26dd0212ef86")
 		(property "Reference" "D4"
-			(at 50.4825 29.21 0)
+			(at 166.0525 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6146,7 +6702,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 50.4825 31.75 0)
+			(at 166.0525 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6156,7 +6712,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 35.56 0)
+			(at 166.37 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6167,7 +6723,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 35.56 0)
+			(at 166.37 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,7 +6734,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 50.8 35.56 0)
+			(at 166.37 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6390,7 +6946,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 50.8 45.72 0)
+		(at 166.37 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6401,7 +6957,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac9ae8a4-31fe-4a68-bf26-76773228b901")
 		(property "Reference" "D2"
-			(at 50.4825 39.37 0)
+			(at 166.0525 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6411,7 +6967,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 50.4825 41.91 0)
+			(at 166.0525 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6421,7 +6977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 45.72 0)
+			(at 166.37 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6432,7 +6988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 45.72 0)
+			(at 166.37 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6443,7 +6999,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 50.8 45.72 0)
+			(at 166.37 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6469,86 +7025,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V8")
-		(at 57.15 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c15fd23f-855f-440c-bf80-882712987685")
-		(property "Reference" "#PWR02"
-			(at 57.15 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V8"
-			(at 57.15 15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V8\""
-			(at 57.15 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1dac7b61-83de-4d85-981f-26e2c9e6ee6c")
-		)
-		(instances
-			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 96.52 43.18 0)
+		(at 218.44 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6559,7 +7037,7 @@
 		(fields_autoplaced yes)
 		(uuid "e64ec5d4-2a1b-4238-b2a8-06fe3974ef80")
 		(property "Reference" "Q3"
-			(at 102.87 41.9099 0)
+			(at 224.79 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6570,7 +7048,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 102.87 44.4499 0)
+			(at 224.79 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6581,7 +7059,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 45.085 0)
+			(at 223.52 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6594,7 +7072,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 101.6 46.99 0)
+			(at 223.52 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +7084,7 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 96.52 43.18 0)
+			(at 218.44 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6636,7 +7114,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal_GND24")
-		(at 22.86 26.67 0)
+		(at 33.02 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6647,7 +7125,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd568a74-8f0e-46b9-8ac5-77defe893077")
 		(property "Reference" "Y1"
-			(at 22.86 17.78 0)
+			(at 33.02 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6657,7 +7135,7 @@
 			)
 		)
 		(property "Value" "Crystal_GND24"
-			(at 22.86 20.32 0)
+			(at 33.02 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6667,7 +7145,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 22.86 26.67 0)
+			(at 33.02 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6678,7 +7156,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 26.67 0)
+			(at 33.02 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6689,7 +7167,7 @@
 			)
 		)
 		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 22.86 26.67 0)
+			(at 33.02 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6700,7 +7178,7 @@
 			)
 		)
 		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-			(at 22.86 39.37 0)
+			(at 33.02 49.53 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -6711,7 +7189,7 @@
 			)
 		)
 		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-			(at 22.86 41.91 0)
+			(at 33.02 52.07 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -6744,7 +7222,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 96.52 31.75 0)
+		(at 218.44 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6755,7 +7233,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd944d82-49d1-4ff7-8c7e-05e980fc3a3f")
 		(property "Reference" "Q2"
-			(at 102.87 30.4799 0)
+			(at 224.79 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6766,7 +7244,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 102.87 33.0199 0)
+			(at 224.79 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6777,7 +7255,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 33.655 0)
+			(at 223.52 42.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6790,7 +7268,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 101.6 35.56 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6802,7 +7280,7 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 96.52 31.75 0)
+			(at 218.44 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
