@@ -1,0 +1,10 @@
+.history/
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+*~
+_autosave-*
+fp-info-cache
