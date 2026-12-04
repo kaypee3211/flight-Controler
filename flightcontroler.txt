@@ -28,55 +28,105 @@ AMS1117-3.3 -> stabilize
 8.Acelelator:
 1xICM-42688-P
 
-9.Resistors:
+---------------------------------------------------------------------------------
 
+10.Condenstators, resistors, coils
 
-
-
-10.Condenstators:
 cerammic vs electrolytic:
 ceramic dont have polarisatiion (+-) and is faster than electrolytic and have very high reliability but have less power values
 
+---------------------------
 STM32F405RGT6 
+1x100nf (decoupling capacitor)
 
-TPS61023DRLT 
 
-NRF24L01 
 
-W25Q128JVSIQ 
 
+---------------------------
+TPS61023DRLT:
+
+Condenstators:
+-2x22uf
+-1x10uf
+
+resistors:
+-1x732kom
+-1x100kom
+
+coil:
+-1x1uH
+---------------------------
+
+NRF24L01
+Condenstators:
+ 1x100nf (decoupling capacitor )
+ 1x10uf
+parallel with gnd and vcc both
+
+
+
+---------------------------
+
+W25Q128JVSIQ -playing role of black box (flash)
+1x100nf (decoupling capacitor)
+????? !!!!!!1q
+
+
+
+
+---------------------------
 ICM-42688-P 
 
+Condenstators: (SPI)
+1x2,2xuf
+1x0.1uf
+1x10nf
+
+
+
+---------------------------
 BMP388 
 
+Condenstators:
+For spi: (faster, more cables)
+2x100nf
+
+
+For i2c: (slower, less cables)
+Condenstators:
+2x100nf
+resistors:
+2x4.7kom
+
+---------------------------
 SN65HVD230DR 
-
+1x100nf (decoupling capacitor )
+1x120om rezsitort ( only if the can is the lasts in line - optional)
+---------------------------
 Motors 
+---------------------------
 
-AMS1117-3.3
+
+---------------------------
+AMS1117-3.3 -added
+
+Condenstators: -added
+1x22uf
+1x10uf
+
+---------------------------
 
 CRYSTAL_GND24
 
 
 
-
-
-
-rezonator kwarcowy 8mhz i 16mhz
-2x18pf //2pf konsendaotr
-
-
+---------------------------
 11.Gps:
 
-
-13.Barometer:
-1xDPS310
+---------------------------
 
 
 
-Additions:
-W25Q128JV - playing role of black box (flash)
-2xSN65HVD230DR - CAN
 
 
 

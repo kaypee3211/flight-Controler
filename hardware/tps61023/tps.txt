@@ -1,0 +1,5 @@
+gnd - gnd
+vout - output
+fb - voltage feedback of adjustable output - tps wants always 0.6V inside so we lie to him about output voltage using resistors to force tps to improve voltage output
+sw - switch pin of the converter , the only pin in tps which can switch from gnd and vout thats why we connect coil to it. Without coil there woudlnt be any voltage up bcs its only happeing of switchiing power of a coil. One coil leg to vin and other to sw (sw - vout or gnd) 
+en - enable logic input. High - on, Low - off
