@@ -43,7 +43,7 @@ STM32F405RGT6
 
 
 ---------------------------
-TPS61023DRLT:
+TPS61023DRLT:-added
 
 Condenstators:
 -2x22uf
@@ -75,7 +75,7 @@ W25Q128JVSIQ -playing role of black box (flash)
 
 
 ---------------------------
-ICM-42688-P 
+ICM-42688-P -added
 
 Condenstators: (SPI)
 1x2,2xuf
@@ -85,7 +85,7 @@ Condenstators: (SPI)
 
 
 ---------------------------
-BMP388 
+BMP388  -added
 
 Condenstators:
 For spi: (faster, more cables)
@@ -110,7 +110,7 @@ Motors
 ---------------------------
 AMS1117-3.3 -added
 
-Condenstators: -added
+Condenstators: 
 1x22uf
 1x10uf
 
