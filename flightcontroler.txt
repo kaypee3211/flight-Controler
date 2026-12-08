@@ -30,8 +30,7 @@ AMS1117-3.3 -> stabilize
 
 ---------------------------------------------------------------------------------
 
-10.Condenstators, resistors, coils
-
+10.Condenstators (Capacitor_SMD:C_0805_2012Metric), resistors(Resistor_SMD:R_0805_2012Metric), coils(Inductor_SMD:L_1210_3225Metric), diode sohtykego(Diode_SMD:D_SOD-123), crystal(Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm):
 cerammic vs electrolytic:
 ceramic dont have polarisatiion (+-) and is faster than electrolytic and have very high reliability but have less power values
 

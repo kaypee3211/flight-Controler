@@ -1,3 +1,9 @@
 ~ in kid cad while hovering over elements light up connected items
 MOSI - SDI
 MISO - SDO
+
+piny  - wystajace bolce
+socket- tam wpinam bolce
+
+gdy jest Conn_liczba_liczba2 - to liczba odpowiada za ile ma byc pinow jak 2 to po dwoch stronach a liczba2 ile ma ich byc po jednej stronie po jednej kolumnie
+
