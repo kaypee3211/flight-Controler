@@ -1,0 +1,12 @@
+4 copper layers:
+1-signals: icm, barometer, stm32, radio
+2-GND
+3-POWER:  
+4-rest: sh65, W25, stlinkv2, TPS, AM1117,
+
+
+advatanages of using layers:
+-better colling 
+-easier way to manage traces
+-the power is more stabilized witohut voltage updowns
+-less signal interference
