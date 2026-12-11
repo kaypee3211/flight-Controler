@@ -214,6 +214,7 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.25,
         0.5,
         0.8,
@@ -682,7 +683,7 @@
         "uuid": "91cd821d-95e7-433a-bbfd-6608f523ab0e"
       }
     ],
-    "used_designators": "#PWR1-71,AMS_C1-2,BAR_C6-7,C1-25,D1-9,ICM_C8-9,ICM_C11,J1-8,L1,M1_D7-10,M1_J6-9,M1_Q6-9,M1_R7-14,M2_D6,M2_J2,M2_Q5,M2_R5-6,M3_D8,M3_J7,M3_Q7,M3_R9-10,M4_D9,M4_J8,M4_Q8,M4_R11-12,Q1-8,R1-12,T_C3-5,T_L1,T_R1-2,U1-9,W_C12,W_R3-4,Y1-2",
+    "used_designators": "#PWR1-71,AMS_C1-2,BAR_C6-7,C1-25,D1-9,ICM_C8-9,ICM_C11,J1-8,L1,M1_D7-10,M1_J6-9,M1_Q6-9,M1_R7-14,M2_D6,M2_J2,M2_Q5,M2_R5-6,M3_D8,M3_J7,M3_Q7,M3_R9-10,M4_D9,M4_J8,M4_Q8,M4_R11-12,NT1,Q1-8,R1-12,T_C3-5,T_L1,T_R1-2,U1-9,W_C12,W_R3-4,Y1-2",
     "variants": []
   },
   "sheets": [

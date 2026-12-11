@@ -2357,7 +2357,7 @@
 		(dnp no)
 		(uuid "305d5fd6-55b7-46b5-a312-fe0f43615567")
 		(property "Reference" "T_L1"
-			(at 118.1099 95.25 0)
+			(at 118.11 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

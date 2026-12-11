@@ -516,6 +516,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ICM-42688-P:ICM-42688-P"
 			(pin_names
 				(offset 1.016)
@@ -1300,12 +1442,6 @@
 		(uuid "4f5e0818-a305-4330-a7fd-6c6004a6c57c")
 	)
 	(junction
-		(at 102.87 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91c02b66-907e-4524-a69a-df15b9a977d1")
-	)
-	(junction
 		(at 130.58 121.285)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1316,12 +1452,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ada8ac66-a26d-4fb2-a13b-0e411e55a1b3")
-	)
-	(junction
-		(at 120.65 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1c25beb-fb86-486a-9de5-ec9f527a8132")
 	)
 	(junction
 		(at 130.58 103.505)
@@ -1391,6 +1521,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 49.53) (xy 116.84 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130a972f-9930-4378-91c3-455fc4beb104")
+	)
+	(wire
+		(pts
 			(xy 102.87 63.5) (xy 106.68 63.5)
 		)
 		(stroke
@@ -1431,16 +1571,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 63.5) (xy 102.87 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29859c87-0ec5-4d5b-9dab-8ff7efa0b883")
-	)
-	(wire
-		(pts
 			(xy 116.84 49.53) (xy 125.73 49.53)
 		)
 		(stroke
@@ -1451,13 +1581,23 @@
 	)
 	(wire
 		(pts
-			(xy 125.5 111.125) (xy 121.69 111.125)
+			(xy 123.19 111.125) (xy 121.69 111.125)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3a114c02-5576-4519-aea6-03e282747a51")
+	)
+	(wire
+		(pts
+			(xy 133.35 68.58) (xy 132.08 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "485a43cf-a9c8-49dc-ab08-4df1e462733f")
 	)
 	(wire
 		(pts
@@ -1471,7 +1611,27 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 49.53) (xy 116.84 49.53)
+			(xy 133.35 69.85) (xy 133.35 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6426ac82-0228-439c-b116-7b051b43bb53")
+	)
+	(wire
+		(pts
+			(xy 46.99 62.23) (xy 52.07 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68057a67-bcb9-41e8-9b6b-1282ad09f285")
+	)
+	(wire
+		(pts
+			(xy 111.76 43.18) (xy 115.57 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1481,13 +1641,33 @@
 	)
 	(wire
 		(pts
-			(xy 125.5 113.665) (xy 125.5 111.125)
+			(xy 123.19 114.3) (xy 123.19 111.125)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "77e44291-b668-47b3-8ffc-071673b980df")
+	)
+	(wire
+		(pts
+			(xy 46.99 67.31) (xy 52.07 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8b5231-38e8-42e2-8a5a-29ac438df71a")
+	)
+	(wire
+		(pts
+			(xy 46.99 64.77) (xy 52.07 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95b1abf1-a8d5-44be-8daf-261ee1721a74")
 	)
 	(wire
 		(pts
@@ -1521,7 +1701,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 69.85) (xy 120.65 69.85)
+			(xy 120.65 68.58) (xy 127 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1548,6 +1728,16 @@
 			(type default)
 		)
 		(uuid "b6f8472e-fe86-4d6d-a6ef-375ff40db157")
+	)
+	(wire
+		(pts
+			(xy 101.6 54.61) (xy 102.87 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc457cb1-1578-464e-aaea-a54a09aea9a6")
 	)
 	(wire
 		(pts
@@ -1621,7 +1811,27 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 69.85) (xy 120.65 71.12)
+			(xy 46.99 69.85) (xy 52.07 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b70a2b-2f29-4dd0-8bb8-83855be61df8")
+	)
+	(wire
+		(pts
+			(xy 115.57 43.18) (xy 115.57 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e60db449-45b3-4535-a7f8-df8eba0b1131")
+	)
+	(wire
+		(pts
+			(xy 120.65 68.58) (xy 120.65 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1669,145 +1879,407 @@
 		)
 		(uuid "fa14f263-3124-49cc-85f0-b6095b06405d")
 	)
-	(label "SDO_ICM"
-		(at 52.07 69.85 180)
+	(label "VDDIO_ICM"
+		(at 132.08 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "1180b3e5-5bce-4b92-afd1-4943f6185341")
+		(uuid "b92f33fb-8380-4011-b5d0-eb8d67be5d19")
 	)
-	(label "SCL_ICM"
-		(at 52.07 64.77 180)
+	(global_label "CS_ICM"
+		(shape input)
+		(at 46.99 62.23 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "1989b714-ddae-41cd-a154-e7bf60f9bb6a")
+		(uuid "07d983da-44dd-4f55-b8b5-acc2b46ddd8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.2315 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "VDD_ICM"
+	(global_label "SDI_BMP"
+		(shape input)
+		(at 88.67 113.665 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "112c4a46-aa02-4a7a-aed5-46c4457acf29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.6415 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VDD_ICM"
+		(shape input)
+		(at 111.76 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12499947-d188-440a-a81b-bc9e09f1aa05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.8524 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "INT1_ICM"
+		(shape input)
+		(at 101.6 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c4cd8d5-f85b-4dd2-b720-3c478c067927")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.9914 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDI_ICM"
+		(shape input)
+		(at 46.99 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d85493c-6ffa-4d8c-97c2-4dca2016f1ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 36.6267 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCK_BMP"
+		(shape input)
+		(at 88.67 111.125 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5199373c-0455-4ed9-8d14-6d526c28c0d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.9763 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VDD_ICM"
+		(shape input)
 		(at 102.87 49.53 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "226fb471-2dbe-43c8-ad94-f404231db290")
+		(uuid "57fe981a-91af-4351-95f6-4be2f418bb15")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.7776 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "CS_ICM"
-		(at 52.07 62.23 180)
+	(global_label "SDO_ICM"
+		(shape input)
+		(at 46.99 69.85 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "325f9358-f5dc-46aa-a1d1-940ba576db0f")
+		(uuid "64a79766-b51b-49c9-b10c-2e7788a2fdb2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.901 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "VDD_ICM"
-		(at 114.3 49.53 0)
+	(global_label "INT_BMP"
+		(shape input)
+		(at 123.19 114.3 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "37941de4-1f83-4e34-9079-64f8c25f5f01")
+		(uuid "7bebe82f-7e76-4400-bbee-0971190a06ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.3429 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "CSB_BMP"
-		(at 88.67 108.585 0)
+	(global_label "SDO_BMP"
+		(shape input)
+		(at 88.67 116.205 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "4546fe4c-81cf-4536-9b47-e5a929593796")
+		(uuid "91f9827b-d6e3-4a93-9684-372a2ee2fde3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.9158 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "SDO_BMP"
-		(at 88.67 116.205 0)
+	(global_label "SCL_ICM"
+		(shape input)
+		(at 46.99 64.77 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "6be6401f-0804-44e3-b1d4-38a0dab84c37")
+		(uuid "bc328d0a-f992-440a-af91-113aa6d29e23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 36.2034 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "VDDIO_ICM"
+	(global_label "CSB_BMP"
+		(shape input)
+		(at 88.67 108.585 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fae046f8-13ec-4505-b80f-8ee2ab3ff2fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.9763 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VDDIO_ICM"
+		(shape input)
 		(at 102.87 52.07 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "9486b940-ca46-40b6-8f96-7c5121abf007")
+		(uuid "fd7cb2cb-344a-404e-b087-c7593a7ac893")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.7129 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "VDDIO_ICM"
-		(at 119.38 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 129.54 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04bfcda0-2d32-4dcf-96d4-f0cc2346e837")
+		(property "Reference" "NT1"
+			(at 129.54 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify right bottom)
 		)
-		(uuid "a113c0ed-a568-4b44-8d58-325849c63bae")
-	)
-	(label "INT1_ICM"
-		(at 102.87 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Value" "NetTie_2"
+			(at 129.54 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "b721b31c-691c-4846-8156-2a0af45dba23")
-	)
-	(label "SDI_BMP"
-		(at 88.67 113.665 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Footprint" ""
+			(at 129.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "c3a9dcd8-767b-4741-9d10-b40a6fd539ec")
-	)
-	(label "SCK_BMP"
-		(at 88.67 111.125 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Datasheet" ""
+			(at 129.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "d4f893ed-b8ca-4881-a9e3-2b14bddc915f")
-	)
-	(label "INT_BMP"
-		(at 125.5 113.665 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Description" "Net tie, 2 pins"
+			(at 129.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify right bottom)
 		)
-		(uuid "d968b441-c314-4fc4-b2be-2b3e0326d1f0")
-	)
-	(label "SDI_ICM"
-		(at 52.07 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(pin "1"
+			(uuid "4149373e-ebf4-4be3-b620-f480b40f92e3")
+		)
+		(pin "2"
+			(uuid "f662c3f7-867b-4b02-93f2-1e8d14ac6438")
+		)
+		(instances
+			(project "flight_controler"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
+					(reference "NT1")
+					(unit 1)
+				)
 			)
-			(justify right bottom)
 		)
-		(uuid "f2f485bd-5b3c-4e15-96fb-cd222f17e1d2")
 	)
 	(symbol
 		(lib_id "BMP388:BMP388")
@@ -1995,6 +2467,87 @@
 			(project "flight_controler"
 				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 133.35 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "151a8d75-fdac-4956-b048-f63da2935330")
+		(property "Reference" "ICM_C11"
+			(at 134.62 71.628 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 135.636 75.184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 134.3152 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 133.35 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4372b14b-263b-4a1a-a04d-0053de57807c")
+		)
+		(pin "2"
+			(uuid "89892f07-0d98-4037-932a-b54e41f057f6")
+		)
+		(instances
+			(project "flight_controler"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
+					(reference "ICM_C11")
 					(unit 1)
 				)
 			)
@@ -2983,87 +3536,6 @@
 			(project "flight_controler"
 				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 120.65 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7fe4cc08-4771-4b49-ae2b-25a9bd9317b5")
-		(property "Reference" "ICM_C11"
-			(at 121.92 72.898 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 122.936 76.454 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 121.6152 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 120.65 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e9395de7-183d-4cec-9514-fb80451b3e6a")
-		)
-		(pin "2"
-			(uuid "d9bae001-285d-4396-a58f-f26cdda01f48")
-		)
-		(instances
-			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
-					(reference "ICM_C11")
 					(unit 1)
 				)
 			)

@@ -1385,6 +1385,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 97.79) (xy 58.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7931ed31-53f3-4ce1-8e55-b1c2ac083583")
+	)
+	(wire
+		(pts
 			(xy 57.15 100.33) (xy 58.42 100.33)
 		)
 		(stroke
@@ -1619,7 +1629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33e5b5f3-3bb9-461c-a7c6-88dd6d12027c")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR029"
 			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1679,7 +1689,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -1698,7 +1708,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4189d045-2a0d-4763-99b3-f2194b0615ee")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR030"
 			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -1758,7 +1768,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -1777,7 +1787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46a968f6-ff5b-4fc4-bbec-e3e6612689e5")
-		(property "Reference" "U"
+		(property "Reference" "U2"
 			(at 66.04 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1907,7 +1917,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "U2")
 					(unit 1)
 				)
@@ -1926,7 +1936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b18e478-439a-4f73-93a1-ddbe276c50a7")
-		(property "Reference" "W_R"
+		(property "Reference" "W_R3"
 			(at 50.8 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1987,7 +1997,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "W_R3")
 					(unit 1)
 				)
@@ -2005,7 +2015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56cf3d2a-df4f-494e-844f-1b3413320942")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR032"
 			(at 41.91 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2065,7 +2075,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -2083,7 +2093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93abc9b3-0a26-44b8-b2cb-9a157a743cd0")
-		(property "Reference" "W_R"
+		(property "Reference" "W_R4"
 			(at 49.022 107.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2144,7 +2154,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "W_R4")
 					(unit 1)
 				)
@@ -2163,7 +2173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b16f8b1e-a059-4877-b247-55f8a03d1e5c")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR031"
 			(at 90.17 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2223,7 +2233,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -2241,7 +2251,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b75603df-6d1c-4643-8fc1-a1c420443a48")
-		(property "Reference" "W_C"
+		(property "Reference" "W_C12"
 			(at 120.65 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2304,7 +2314,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "W_C12")
 					(unit 1)
 				)
@@ -2323,7 +2333,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bffc9188-44c8-419a-a4da-407cb2cc9980")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR026"
 			(at 49.53 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2383,7 +2393,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -2402,7 +2412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df939553-1571-41c4-a3c6-5b71c46484bc")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR027"
 			(at 46.99 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2462,7 +2472,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -2481,7 +2491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb2679f6-46fe-49c8-a888-1241a260a989")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR028"
 			(at 125.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2541,7 +2551,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -2560,7 +2570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc107ecc-1b0e-4ecf-b939-cd4478b9a7af")
-		(property "Reference" "U"
+		(property "Reference" "U5"
 			(at 86.36 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2726,7 +2736,7 @@
 		)
 		(instances
 			(project "flight_controler"
-				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ab5809bb-ca0c-4772-9d42-4a01950cf46a"
 					(reference "U5")
 					(unit 1)
 				)

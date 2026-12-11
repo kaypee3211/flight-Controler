@@ -28,6 +28,10 @@ AMS1117-3.3 -> stabilize
 8.Acelelator:
 1xICM-42688-P
 
+
+9.connections:
+1x
+
 ---------------------------------------------------------------------------------
 
 10.Condenstators (Capacitor_SMD:C_0805_2012Metric), resistors(Resistor_SMD:R_0805_2012Metric), coils(Inductor_SMD:L_1210_3225Metric), diode sohtykego(Diode_SMD:D_SOD-123), crystal(Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm):
