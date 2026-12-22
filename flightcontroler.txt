@@ -1,52 +1,61 @@
-1.motors:
+
+1.LIST OF DEVICES
+
+1.1 Motors
+
+1.1.1.motors:
 4xbrushed motors 8520 - 3.8V
 
-2.proppelers
+1.1.2.proppelers
 45mm||55mm:
 
-3.Stabilizator:
+4xD_Schottky
+4xtransistor 
+4x100om
+4x10kOM
 
-_xTPS61023 (5v) -> volt boost -> using voltage divider could multiply outcome power (0.6V) -> voltage restitors makes it 8 times slover  and tps61023 thinks he must pomp another voltaeg than we got 0.6V * 8 = 4.8V
-AMS1117-3.3 -> stabilize
+1.2 navigation
 
-3.1 Transistors:
-4xAO3400A   
-
-4.diode:
-4xschotyykego diode
-
-5.battery:
-1s 650mah
-
-6.Radio:
-1xnrf24l01
-
-7.Proccesors:
-1xSTM32F405RGT6
-1x ST Link V2
-
-8.Acelelator:
+1.2.1.Acelelator:
 1xICM-42688-P
 
+Condenstators: (SPI)
+1x2,2xuf
+1x0.1uf
+1x10nf
+------------
+1.2.2xBMP388
 
-9.connections:
-1x
+Condenstators:
+For spi: (faster, more cables)
+2x100nf
 
----------------------------------------------------------------------------------
+For i2c: (slower, less cables)
+Condenstators:
+2x100nf
+resistors:
+2x4.7kom
 
-10.Condenstators (Capacitor_SMD:C_0805_2012Metric), resistors(Resistor_SMD:R_0805_2012Metric), coils(Inductor_SMD:L_1210_3225Metric), diode sohtykego(Diode_SMD:D_SOD-123), crystal(Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm):
-cerammic vs electrolytic:
-ceramic dont have polarisatiion (+-) and is faster than electrolytic and have very high reliability but have less power values
+1.3 communication
 
----------------------------
-STM32F405RGT6 
-1x100nf (decoupling capacitor)
+1.3.1 ST Link V2
+
+1.3.2 NRF24L01
+Condenstators:
+ 1x100nf (decoupling capacitor )
+ 1x10uf
+parallel with gnd and vcc both
 
 
+1.4 power
 
+1.4.1 AMS1117-3.3
 
----------------------------
-TPS61023DRLT:-added
+Condenstators: 
+1x22uf
+1x10uf
+
+1.4.2 TPS61023DRLT:-added
 
 Condenstators:
 -2x22uf
@@ -58,79 +67,38 @@ resistors:
 
 coil:
 -1x1uH
----------------------------
-
-NRF24L01
-Condenstators:
- 1x100nf (decoupling capacitor )
- 1x10uf
-parallel with gnd and vcc both
 
 
+1.5 connections
 
----------------------------
-
-W25Q128JVSIQ -playing role of black box (flash)
+1.5.1 W25Q128JVSIQ -playing role of black box (flash)
 1x100nf (decoupling capacitor)
 ????? !!!!!!1q
 
-
-
-
----------------------------
-ICM-42688-P -added
-
-Condenstators: (SPI)
-1x2,2xuf
-1x0.1uf
-1x10nf
-
-
-
----------------------------
-BMP388  -added
-
-Condenstators:
-For spi: (faster, more cables)
-2x100nf
-
-
-For i2c: (slower, less cables)
-Condenstators:
-2x100nf
-resistors:
-2x4.7kom
-
----------------------------
-SN65HVD230DR 
+1.5.2 SN65HVD230DR 
 1x100nf (decoupling capacitor )
 1x120om rezsitort ( only if the can is the lasts in line - optional)
----------------------------
-Motors 
----------------------------
-
-
----------------------------
-AMS1117-3.3 -added
-
-Condenstators: 
-1x22uf
-1x10uf
-
----------------------------
-
-CRYSTAL_GND24
 
 
 
----------------------------
-11.Gps:
-
----------------------------
+1.6 main
 
 
+1.6.1 STM32F405RGT6
+crystal
+1x100nf (decoupling capacitor)
 
 
+1.7 footprints
+
+Condenstators (Capacitor_SMD:C_0805_2012Metric)
+resistors(Resistor_SMD:R_0805_2012Metric)
+coils(Inductor_SMD:L_1210_3225Metric)
+diode sohtykego(Diode_SMD:D_SOD-123)
+crystal(Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm):
+
+
+1.8 pilot
 
 
 Pilot:
@@ -152,3 +120,50 @@ Pilot:
 
 
 1.6.Condenstators:
+
+
+
+
+
+
+2. POWER USAGE
+
+
+2.1 Motors (VBAT: 3.7V - 4.2V)
+- 4x Brushed Motors 8520 (45mm / 55mm propellers):
+  * 1x motor: ~1000 - 1800 mA avg (peak: ~2500 - 3000 mA)
+  * 4x motors total: ~4000 - 7200 mA avg (peak: ~10000 - 12000 mA)
+
+
+
+2.2 Navigation (3.3V)
+- 1x ICM-42688-P: ~0.9 mA avg (peak: ~1.2 mA)
+- 1x BMP388: ~0.05 mA avg (peak: ~0.7 mA)
+
+
+
+2.3 Communication (3.3V)
+- 1x ST-Link V2: 0 mA during flight (programming only)
+- 1x NRF24L01: ~12 mA avg (peak: ~15 mA; PA+LNA version up to ~150 mA)
+
+
+
+2.4 Power (Own consumption)
+- 1x AMS1117-3.3: ~5 mA avg (peak: ~10 mA)
+- 1x TPS61023DRLT: ~0.02 mA quiescent (efficiency ~94%)
+
+
+
+2.5 Connections (3.3V)
+- 1x W25Q128JVSIQ (Flash / Blackbox): ~10 mA avg (peak: ~25 mA)
+- 1x SN65HVD230DR (CAN): ~10 mA avg (peak: ~60 mA)
+
+
+
+2.6 Main (3.3V)
+- 1x STM32F405RGT6: ~65 mA avg (peak: ~150 mA)
+
+
+
+----------------------------------------
+

@@ -10,3 +10,9 @@ advatanages of using layers:
 -easier way to manage traces
 -the power is more stabilized witohut voltage updowns
 -less signal interference
+
+when we have a square that is used ad a borders to our device we should change its properties to layer: edge cuts to inform of the edges -> addition we could also add border radius
+
+clikcng u multiple time while selectinge wire lines can delete all line instead a part of it
+
+Inspect → Design Rules Checker → Run DRC

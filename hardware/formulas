@@ -1,0 +1,23 @@
+---------------------------------------------------
+Decoupling capacitor:
+
+
+C = (I * deltaT) / deltaV
+
+C      - required capacitance [F]
+I      - current step / load transient (jump in current) [A]
+deltaT - duration of the current spike / response time [s]
+deltaV - maximum allowable voltage drop (voltage sag) [V]
+
+in project case:
+
+
+---------------------------------------------------
+RC module - used in delay esp32 start
+
+r = R * C 
+r - delay time of 
+R - ressistor
+C - condenstator
+
+using this formula you can count condenstator and ressitor needed for exact delay

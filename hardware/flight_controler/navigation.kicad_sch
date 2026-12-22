@@ -1511,7 +1511,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 78.74) (xy 120.65 80.01)
+			(xy 120.65 77.47) (xy 120.65 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1551,7 +1551,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 71.12) (xy 120.65 71.12)
+			(xy 114.3 71.12) (xy 127 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1591,13 +1591,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 68.58) (xy 132.08 68.58)
+			(xy 133.35 77.47) (xy 120.65 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "485a43cf-a9c8-49dc-ab08-4df1e462733f")
+		(uuid "54d02ef9-998a-4c5e-829c-b68ebd5afe8a")
+	)
+	(wire
+		(pts
+			(xy 133.35 71.12) (xy 132.08 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "600b247e-055b-455d-a3c4-935bb6261671")
 	)
 	(wire
 		(pts
@@ -1608,16 +1618,6 @@
 			(type default)
 		)
 		(uuid "618151b5-fd9c-4e69-bbb7-3767c0808529")
-	)
-	(wire
-		(pts
-			(xy 133.35 69.85) (xy 133.35 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6426ac82-0228-439c-b116-7b051b43bb53")
 	)
 	(wire
 		(pts
@@ -1638,6 +1638,26 @@
 			(type default)
 		)
 		(uuid "6cd0e907-4924-408b-9cb8-9c54e58104eb")
+	)
+	(wire
+		(pts
+			(xy 115.57 43.18) (xy 115.57 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7675f2bf-403b-4e8a-a8c3-4da2dd42b1e8")
+	)
+	(wire
+		(pts
+			(xy 115.57 48.26) (xy 115.57 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "768368a0-2c67-4e16-89cc-5739cd0c4df1")
 	)
 	(wire
 		(pts
@@ -1681,6 +1701,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 46.99) (xy 124.46 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a094fb0a-fa8b-479d-95bb-57de7a0ee482")
+	)
+	(wire
+		(pts
 			(xy 121.69 103.505) (xy 130.58 103.505)
 		)
 		(stroke
@@ -1698,16 +1728,6 @@
 			(type default)
 		)
 		(uuid "a0e1b3ac-afb9-4b2e-9b84-abbb5b638ab1")
-	)
-	(wire
-		(pts
-			(xy 120.65 68.58) (xy 127 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae547fa4-917b-414a-9034-1be0df46fe42")
 	)
 	(wire
 		(pts
@@ -1781,6 +1801,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 48.26) (xy 115.57 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8af908a-0e4b-4019-968c-515a86fcd5f4")
+	)
+	(wire
+		(pts
 			(xy 88.67 113.665) (xy 96.29 113.665)
 		)
 		(stroke
@@ -1801,7 +1831,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 49.53) (xy 130.81 49.53)
+			(xy 125.73 49.53) (xy 133.35 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1821,23 +1851,13 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 43.18) (xy 115.57 49.53)
+			(xy 115.57 46.99) (xy 119.38 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e60db449-45b3-4535-a7f8-df8eba0b1131")
-	)
-	(wire
-		(pts
-			(xy 120.65 68.58) (xy 120.65 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed328fb1-ccb0-4f3c-9978-1c16b7cef366")
+		(uuid "e1fe5c8f-0466-440b-868c-b738a508ccd2")
 	)
 	(wire
 		(pts
@@ -1861,6 +1881,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 71.12) (xy 133.35 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d55e56-d9b7-42cb-94a5-b620a4e2ee2f")
+	)
+	(wire
+		(pts
 			(xy 130.58 103.505) (xy 130.58 108.585)
 		)
 		(stroke
@@ -1880,7 +1910,7 @@
 		(uuid "fa14f263-3124-49cc-85f0-b6095b06405d")
 	)
 	(label "VDDIO_ICM"
-		(at 132.08 68.58 0)
+		(at 133.35 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2203,7 +2233,7 @@
 	)
 	(symbol
 		(lib_id "Device:NetTie_2")
-		(at 129.54 68.58 0)
+		(at 121.92 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2211,10 +2241,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "04bfcda0-2d32-4dcf-96d4-f0cc2346e837")
-		(property "Reference" "NT1"
-			(at 129.54 63.5 0)
+		(uuid "045c3845-1335-45b8-bdc2-afd8c98316a5")
+		(property "Reference" "NT2"
+			(at 121.92 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2224,7 +2253,7 @@
 			)
 		)
 		(property "Value" "NetTie_2"
-			(at 129.54 66.04 0)
+			(at 120.904 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2234,7 +2263,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 68.58 0)
+			(at 121.92 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2245,7 +2274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 68.58 0)
+			(at 121.92 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2256,7 +2285,86 @@
 			)
 		)
 		(property "Description" "Net tie, 2 pins"
-			(at 129.54 68.58 0)
+			(at 121.92 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "144754ae-e693-4346-942f-58bd60623c85")
+		)
+		(pin "2"
+			(uuid "5d459cad-6218-4e1e-a5da-d36d6fea1174")
+		)
+		(instances
+			(project "flight_controler"
+				(path "/91cd821d-95e7-433a-bbfd-6608f523ab0e/ee47da78-1be0-424c-b05a-f7761788e85c"
+					(reference "NT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 129.54 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04bfcda0-2d32-4dcf-96d4-f0cc2346e837")
+		(property "Reference" "NT1"
+			(at 129.54 67.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 128.524 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 129.54 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3703,7 +3811,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 130.81 49.53 0)
+		(at 133.35 49.53 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3714,7 +3822,7 @@
 		(fields_autoplaced yes)
 		(uuid "af72976f-5421-4052-9a75-59b3890954d6")
 		(property "Reference" "#PWR017"
-			(at 130.81 53.34 0)
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3725,17 +3833,18 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 130.81 44.45 0)
+			(at 137.16 49.5299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 49.53 0)
+			(at 133.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3746,7 +3855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 49.53 0)
+			(at 133.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3757,7 +3866,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 130.81 49.53 0)
+			(at 133.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
