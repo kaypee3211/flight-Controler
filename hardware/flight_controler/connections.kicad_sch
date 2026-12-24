@@ -1265,7 +1265,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 93.98) (xy 58.42 93.98)
+			(xy 40.64 93.98) (xy 58.42 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1375,7 +1375,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 92.71) (xy 55.88 91.44)
+			(xy 41.91 92.71) (xy 41.91 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1435,7 +1435,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 92.71) (xy 55.88 92.71)
+			(xy 58.42 92.71) (xy 41.91 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1475,7 +1475,7 @@
 	)
 	(global_label "SDO_W"
 		(shape input)
-		(at 54.61 93.98 180)
+		(at 40.64 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1485,7 +1485,7 @@
 		)
 		(uuid "1616ab24-de95-4199-bf05-35a2919cf236")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.3958 93.98 0)
+			(at 31.4258 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1595,7 +1595,7 @@
 	)
 	(global_label "SDI_W"
 		(shape input)
-		(at 55.88 91.44 180)
+		(at 41.91 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1605,7 +1605,7 @@
 		)
 		(uuid "db3cc1be-b8cc-46cc-a765-76d7c8b95a96")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 47.3915 91.44 0)
+			(at 33.4215 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1934,10 +1934,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4b18e478-439a-4f73-93a1-ddbe276c50a7")
 		(property "Reference" "W_R3"
-			(at 50.8 91.44 90)
+			(at 55.88 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1947,7 +1946,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 50.8 93.98 90)
+			(at 45.466 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

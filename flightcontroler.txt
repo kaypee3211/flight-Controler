@@ -5,6 +5,7 @@
 
 1.1.1.motors:
 4xbrushed motors 8520 - 3.8V
+https://kamami.pl/silniki-dc-bez-przekladni/1184746-miniaturowy-silnik-dc-bez-przekladni-typ-8520-5906623450107.html
 
 1.1.2.proppelers
 45mm||55mm:

@@ -1039,6 +1039,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "CHANGE RESSISTORS VALUE IF NEEDED\n"
+		(exclude_from_sim no)
+		(at 156.718 37.084 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0c2f3a21-2c58-450e-8693-160108003793")
+	)
 	(text "100om"
 		(exclude_from_sim no)
 		(at 42.164 77.978 0)
@@ -1048,6 +1058,16 @@
 			)
 		)
 		(uuid "2ff8c972-fae7-4624-af50-7081b55d698a")
+	)
+	(text "DONE\n"
+		(exclude_from_sim no)
+		(at 157.988 25.908 0)
+		(effects
+			(font
+				(size 10 10)
+			)
+		)
+		(uuid "5bde8961-17b7-40b6-8324-9ed510655024")
 	)
 	(text "10Kom"
 		(exclude_from_sim no)
@@ -1671,9 +1691,9 @@
 		)
 		(uuid "fda225c0-b446-420e-93f7-456ab065db40")
 	)
-	(global_label "MOTOR3_PWM"
+	(global_label "MOTOR2_PWM"
 		(shape input)
-		(at 90.805 80.01 180)
+		(at 92.71 38.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1681,9 +1701,9 @@
 			)
 			(justify right)
 		)
-		(uuid "2c61aceb-187c-4833-af48-57baca5a70ec")
+		(uuid "27f1da6d-8e19-4582-89cb-8f8767a4b625")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.1199 80.01 0)
+			(at 77.0249 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1695,9 +1715,9 @@
 			)
 		)
 	)
-	(global_label "MOTOR2_PWM"
+	(global_label "MOTOR3_PWM"
 		(shape input)
-		(at 32.385 38.1 180)
+		(at 34.29 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1705,9 +1725,9 @@
 			)
 			(justify right)
 		)
-		(uuid "43739be8-07f1-44a5-a01d-e6350230c0cc")
+		(uuid "4698bdf4-dd85-46d0-91cd-6779f1292515")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.6999 38.1 0)
+			(at 18.6049 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1721,7 +1741,7 @@
 	)
 	(global_label "MOTOR1_PWM"
 		(shape input)
-		(at 93.345 36.83 180)
+		(at 31.75 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1729,9 +1749,9 @@
 			)
 			(justify right)
 		)
-		(uuid "6a48db38-70b4-4d8a-88d0-31cf6f0a3ab7")
+		(uuid "4a2e510e-1a53-4ef7-8e46-7b2c51f2c802")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.6599 36.83 0)
+			(at 16.0649 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1745,7 +1765,7 @@
 	)
 	(global_label "MOTOR4_PWM"
 		(shape input)
-		(at 33.655 74.93 180)
+		(at 91.44 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1753,9 +1773,9 @@
 			)
 			(justify right)
 		)
-		(uuid "d89c6779-1727-46f0-a047-7d5f5caad13e")
+		(uuid "5ea9bb18-cd97-4e09-a935-e20b3cd4c9c9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.9699 74.93 0)
+			(at 75.7549 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
