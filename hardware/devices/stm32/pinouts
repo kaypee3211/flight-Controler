@@ -1,0 +1,8 @@
+to read pinout every pin column and rows can have many functions based on (szyna xd)
+
+spi1 is the fasted one will be reserved for icm
+spi2 - 
+spi3 - barometr and w25
+
+why spi1 is faster than spi3?
+bcs spi1 is located on apb2 (max 84Mhz) and spi3 is located on APB1 (max 42Mhz)
