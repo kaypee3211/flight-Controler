@@ -50,11 +50,10 @@ parallel with gnd and vcc both
 
 1.4 power
 
-1.4.1 AMS1117-3.3
+1.4.1 AP2112-3.3
 
 Condenstators: 
-1x22uf
-1x10uf
+2x1uF
 
 1.4.2 TPS61023DRLT:-added
 
